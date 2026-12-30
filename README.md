@@ -5,8 +5,7 @@ An AI-powered web application that predicts possible diseases based on user symp
 ---
 
 ## 🚀 Live Demo
-🔗 [Click Here to View the App](https://medicinerecommendationsystembyvineetha-pt2i9blptqjbj3hfsaa2ig.streamlit.app/#know-what-your-symptoms-mean)
-
+🔗 [Click Here to View the App](https://medicinerecommendationsys-szqnywv2uevbrv25lkjxr3.streamlit.app)
 ---
 
 ## Features
